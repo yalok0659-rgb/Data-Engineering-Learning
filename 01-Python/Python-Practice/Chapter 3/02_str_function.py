@@ -1,0 +1,11 @@
+name = "alok Yadav"
+print("length is:",len(name))
+print(name.endswith("dav"))
+print(name.startswith("Alo"))
+print(name.capitalize())
+print(name.lower())
+print(name.upper())
+print(name.title())
+print(name.find("Yadav"))
+# print(name.replace("a","b"))
+print(name.count("a"))
